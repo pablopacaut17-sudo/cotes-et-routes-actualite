@@ -1,0 +1,90 @@
+name: Rattrapage de l’actualité 2000-2010 (5 robots en parallèle)
+
+# 01/12/2026 (demande de Pablo : remonter jusqu'en janvier 2000, le plus vite possible).
+# Cinq robots travaillent en même temps, chacun sur sa tranche d'années, avec toutes les recherches
+# (françaises et anglaises) du robot de rattrapage principal. Chacun garde son avancement dans
+# data/news/segment-N.json et range ses articles dans la même archive (data/news/AAAA-MM.json).
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  push:
+    paths:
+      - ".github/workflows/actualite-segments.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualite-segments
+  cancel-in-progress: false
+
+jobs:
+  tranche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        seg: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Relever une tranche d'années
+        env:
+          SEG: ${{ matrix.seg }}
+        run: |
+          cat > /tmp/segment.py <<'PYEOF'
+          import json, pathlib, sys, time, textwrap, os, datetime
+          Y = pathlib.Path('.github/workflows/actualite-rattrapage.yml').read_text(encoding='utf-8')
+          M = 'PY' + 'EOF'
+          R = {'__name__': 'segment'}
+          exec(textwrap.dedent(Y.split("<<'" + M + "'\n", 1)[1].split('\n          ' + M, 1)[0]), R)
+          A, js = R['A'], R['jour_suivant']
+          TRANCHES = [('2008-02-01', '2010-03-31'), ('2006-01-01', '2008-01-31'), ('2003-12-01', '2005-12-31'),
+                      ('2001-11-01', '2003-11-30'), ('2000-01-01', '2001-10-31')]
+          SEG = int(os.environ['SEG'])
+          DEB, FIN = TRANCHES[SEG]
+          ETAT = pathlib.Path(f'data/news/segment-{SEG}.json')
+          LOG = pathlib.Path(f'data/logs/actualite-segment-{SEG}.txt')
+          T = pathlib.Path(f'/tmp/segment-{SEG}.json')
+          RECH = A['RECHERCHES'] + R['PLUS_FR'] + ['EN:' + q for q in R['PLUS_EN']] + R['COMPLEMENT']
+          BUDGET = 45 * 60
+          now = datetime.datetime.now(datetime.timezone.utc)
+          if '--fusion' in sys.argv:
+              D = json.loads(T.read_text(encoding='utf-8'))
+              ajout = A['fusionner'](D['new'], now)
+              months, srcs = A['ecrire_index'](now)
+              ETAT.write_text(json.dumps(D['etat'], ensure_ascii=False, indent=1), encoding='utf-8')
+              p = D['etat']['pos']
+              LOG.parent.mkdir(parents=True, exist_ok=True)
+              LOG.write_text(f"Dernier passage : {now:%Y-%m-%d %H:%M UTC}\nTranche {DEB} → {FIN} : " + ('✅ terminée.' if p < DEB else f'remontée jusqu’au {js(p, 1)}.')
+                             + f"\n{ajout} articles ajoutés à ce passage ; {sum(months.values())} archivés en tout\n" + '\n'.join(D['rapport'][-40:]) + '\n', encoding='utf-8')
+              print(ajout, 'articles ajoutés')
+              raise SystemExit(0)
+          e = json.loads(ETAT.read_text(encoding='utf-8')) if ETAT.exists() else {}
+          e.setdefault('pos', FIN)
+          new, rapport, t0 = [], [], time.time()
+          while e['pos'] >= DEB and time.time() - t0 < BUDGET:
+              if not R['un_jour'](e['pos'], RECH, new, rapport):
+                  break
+              e['pos'] = js(e['pos'], -1)
+          T.write_text(json.dumps({'new': new, 'rapport': rapport, 'etat': e}, ensure_ascii=False), encoding='utf-8')
+          print(len(new), 'titres relevés ; position', e['pos'])
+          PYEOF
+          python /tmp/segment.py
+          git config user.name "robot-cotes-et-routes"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for essai in $(seq 1 15); do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python /tmp/segment.py --fusion
+            git add data/news data/logs 2>/dev/null || true
+            if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+            git commit -qm "Actualité : rattrapage 2000-2010 (tranche ${SEG})"
+            if git push -q; then exit 0; fi
+            sleep $((10 + RANDOM % 30))
+          done
+          exit 1
