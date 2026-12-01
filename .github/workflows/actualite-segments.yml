@@ -1,4 +1,4 @@
-name: Rattrapage de l’actualité 2000-2010 (5 robots en parallèle)
+name: Rattrapage de l’actualité 2000-2024 (13 robots en parallèle)
 
 # 01/12/2026 (demande de Pablo : remonter jusqu'en janvier 2000, le plus vite possible).
 # Cinq robots travaillent en même temps, chacun sur sa tranche d'années, avec toutes les recherches
@@ -27,7 +27,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        seg: [0, 1, 2, 3, 4]
+        seg: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -44,14 +44,20 @@ jobs:
           R = {'__name__': 'segment'}
           exec(textwrap.dedent(Y.split("<<'" + M + "'\n", 1)[1].split('\n          ' + M, 1)[0]).replace('time.sleep(0.2)', 'time.sleep(0.8)'), R)
           A, js = R['A'], R['jour_suivant']
-          TRANCHES = [('2008-02-01', '2010-03-31'), ('2006-01-01', '2008-01-31'), ('2003-12-01', '2005-12-31'),
-                      ('2001-11-01', '2003-11-30'), ('2000-01-01', '2001-10-31')]
+          # (début, fin, recherches) : 'tout' = toutes les recherches ; 'complement' = seulement les 47 recherches du complément
+          # (de juin 2016 à avril 2024, les recherches principales ont déjà été faites par le robot principal).
+          TRANCHES = [('2008-02-01', '2010-03-31', 'tout'), ('2006-01-01', '2008-01-31', 'tout'), ('2003-12-01', '2005-12-31', 'tout'),
+                      ('2001-11-01', '2003-11-30', 'tout'), ('2000-01-01', '2001-10-31', 'tout'),
+                      ('2014-11-01', '2016-05-31', 'tout'), ('2013-04-01', '2014-10-31', 'tout'), ('2011-09-01', '2013-03-31', 'tout'),
+                      ('2010-04-01', '2011-08-31', 'tout'),
+                      ('2022-05-01', '2024-04-13', 'complement'), ('2020-06-01', '2022-04-30', 'complement'),
+                      ('2018-06-01', '2020-05-31', 'complement'), ('2016-06-01', '2018-05-31', 'complement')]
           SEG = int(os.environ['SEG'])
-          DEB, FIN = TRANCHES[SEG]
+          DEB, FIN, QUOI = TRANCHES[SEG]
           ETAT = pathlib.Path(f'data/news/segment-{SEG}.json')
           LOG = pathlib.Path(f'data/logs/actualite-segment-{SEG}.txt')
           T = pathlib.Path(f'/tmp/segment-{SEG}.json')
-          RECH = A['RECHERCHES'] + R['PLUS_FR'] + ['EN:' + q for q in R['PLUS_EN']] + R['COMPLEMENT']
+          RECH = (A['RECHERCHES'] + R['PLUS_FR'] + ['EN:' + q for q in R['PLUS_EN']] if QUOI == 'tout' else []) + R['COMPLEMENT']
           BUDGET = 45 * 60
           now = datetime.datetime.now(datetime.timezone.utc)
           if '--fusion' in sys.argv:

@@ -39,7 +39,8 @@ jobs:
           A = {'__name__': 'actu'}
           M = 'PY' + 'EOF'
           exec(textwrap.dedent(Y.split("<<'" + M + "'\n", 1)[1].split('\n          ' + M, 1)[0]), A)
-          DEBUT = '2010-04-01'  # 01/12/2026 : 200 mois demandés par Pablo
+          DEBUT = '2000-01-01'  # 01/12/2026 : jusqu'en janvier 2000 (pages anciennes des flux des sites spécialisés)
+          PHASES = '2024-04-14'  # avant cette date, le passé est relevé par les 13 robots parallèles (actualite-segments.yml)
           COMPLET = '2024-11-01'
           PLUS_FR = ['aéroport Nice OR Lyon OR Marseille', 'aéroport Toulouse OR Bordeaux OR Nantes', 'aéroport Beauvais OR Lille OR Strasbourg OR Montpellier', 'aéroport Bâle-Mulhouse OR Genève OR Bruxelles OR Brest OR Biarritz', 'Roissy OR Orly OR "Charles-de-Gaulle"', 'vols annulés OR retards avion', 'grève aérien OR grève pilotes OR grève contrôleurs', 'Lufthansa OR "British Airways" OR Emirates OR "Qatar Airways"', '"Air Corsica" OR "Air Caraïbes" OR "French bee" OR "Air Austral" OR "Air Tahiti Nui"', 'Wizz OR Transavia OR Volotea OR "Air Arabia"', 'A320 OR A350 OR A380 OR "737 MAX" OR 787 OR A220', 'aérien Corse OR Antilles OR Réunion OR Guyane', 'avion insolite OR passager avion']
           PLUS_EN = ['airline', 'airport', 'Airbus aircraft', 'Boeing aircraft', 'aviation accident OR "emergency landing"', 'flight cancelled OR flights delayed']
@@ -116,7 +117,7 @@ jobs:
                           v['fini'] = False
                   e.update({'debut': DEBUT, 'fini': False})
               e.setdefault('dense', jour_suivant(COMPLET, -1))
-              if e.get('fini') and e.get('comp', '9') >= DEBUT:
+              if e.get('fini') and e.get('comp', '9') >= PHASES:
                   e['fini'] = False
               if e.get('fini'):
                   print('Rattrapage déjà terminé.')
@@ -130,16 +131,16 @@ jobs:
                       panne = True
                       break
                   e['jour'] = jour_suivant(e['jour'])
-              while not panne and e['jour'] > fin and (e['ancien'] >= DEBUT) and (time.time() - t0 < BUDGET):
+              while not panne and e['jour'] > fin and (e['ancien'] >= PHASES) and (time.time() - t0 < BUDGET):
                   if not un_jour(e['ancien'], LEGERES, new, rapport):
                       break
                   e['ancien'] = jour_suivant(e['ancien'], -1)
-              while not panne and e['jour'] > fin and e['ancien'] < DEBUT and (e['dense'] >= DEBUT) and (time.time() - t0 < BUDGET):
+              while not panne and e['jour'] > fin and e['ancien'] < PHASES and (e['dense'] >= PHASES) and (time.time() - t0 < BUDGET):
                   if not un_jour(e['dense'], A['RECHERCHES'] + PLUS_FR + ['EN:' + q for q in PLUS_EN], new, rapport):
                       break
                   e['dense'] = jour_suivant(e['dense'], -1)
               e.setdefault('comp', '2026-04-30')
-              while not panne and e['jour'] > fin and e['ancien'] < DEBUT and e['dense'] < DEBUT and e['comp'] >= DEBUT and (time.time() - t0 < BUDGET):
+              while not panne and e['jour'] > fin and e['ancien'] < PHASES and e['dense'] < PHASES and e['comp'] >= PHASES and (time.time() - t0 < BUDGET):
                   if not un_jour(e['comp'], COMPLEMENT, new, rapport):
                       break
                   e['comp'] = jour_suivant(e['comp'], -1)
@@ -169,7 +170,7 @@ jobs:
                           rapport.append(f"… {name} : page {f['page'] - 1} atteinte ({f['plus_ancien'][:10]})")
                   except Exception as _e_:
                       print(f'⚠️ élément ignoré : {type(_e_).__name__} {str(_e_)[:150]}', flush=True)
-              e['fini'] = e['jour'] > fin and e['ancien'] < DEBUT and e['dense'] < DEBUT and e.get('comp', '9') < DEBUT and all((v['fini'] for k, v in e['flux'].items()))
+              e['fini'] = e['jour'] > fin and e['ancien'] < PHASES and e['dense'] < PHASES and e.get('comp', '9') < PHASES and all((v['fini'] for k, v in e['flux'].items()))
               T.write_text(json.dumps({'new': new, 'rapport': rapport, 'etat': e}, ensure_ascii=False), encoding='utf-8')
               print(len(new), 'titres relevés')
               print('\n'.join(rapport))
