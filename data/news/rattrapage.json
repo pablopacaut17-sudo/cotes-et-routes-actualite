@@ -3,19 +3,19 @@
  "ancien": "2016-02-19",
  "flux": {
   "Air Journal": {
-   "page": 435,
+   "page": 450,
    "fini": false,
-   "plus_ancien": "2015-08-21T08:00Z"
+   "plus_ancien": "2015-04-01T08:00Z"
   },
   "Aerobuzz": {
-   "page": 557,
+   "page": 572,
    "fini": false,
-   "plus_ancien": "2015-12-07T13:00Z"
+   "plus_ancien": "2015-08-31T14:41Z"
   },
   "Journal de l’Aviation": {
-   "page": 763,
+   "page": 778,
    "fini": false,
-   "plus_ancien": "2016-01-04T11:59Z"
+   "plus_ancien": "2015-10-28T16:31Z"
   },
   "AeroWeb-fr": {
    "page": 2,
@@ -43,9 +43,9 @@
    "plus_ancien": "2026-11-19T11:16Z"
   },
   "Aerovfr": {
-   "page": 232,
+   "page": 247,
    "fini": false,
-   "plus_ancien": "2015-06-10T10:03Z"
+   "plus_ancien": "2014-12-25T19:01Z"
   },
   "Aérocontact": {
    "page": 2,
@@ -78,9 +78,9 @@
    "plus_ancien": "9999"
   },
   "AirlineGeeks": {
-   "page": 1048,
-   "fini": false,
-   "plus_ancien": "2015-06-19T01:00Z"
+   "page": 1062,
+   "fini": true,
+   "plus_ancien": "2014-03-08T03:14Z"
   },
   "One Mile at a Time": {
    "page": 520,
@@ -88,9 +88,9 @@
    "plus_ancien": "2019-01-04T14:00Z"
   },
   "Leeham News": {
-   "page": 379,
+   "page": 394,
    "fini": false,
-   "plus_ancien": "2015-08-03T07:01Z"
+   "plus_ancien": "2015-03-24T13:45Z"
   },
   "Runway Girl": {
    "page": 2,

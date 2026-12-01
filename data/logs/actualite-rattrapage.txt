@@ -1,11 +1,9 @@
-Dernier passage : 2026-12-01 19:57 UTC
+Dernier passage : 2026-12-01 21:20 UTC
 Rattrapage en cours. Couverture complète : jours traités du 2024-11-01 au 2026-11-29. Couverture allégée : remontée jusqu’au 2016-02-20 (objectif 2000-01-01). Couverture complète des années passées : remontée jusqu’au 2016-06-01. Complément (recherches supplémentaires) : remonté jusqu’au 2024-04-13.
-2762 articles ajoutés à ce passage ; 687702 archivés ; 16287 journaux différents
-… Air Journal : page 434 atteinte (2015-08-21)
-… Aerobuzz : page 556 atteinte (2015-12-07)
-… Journal de l’Aviation : page 762 atteinte (2016-01-04)
-… Aerovfr : page 231 atteinte (2015-06-10)
-• Aviation Week : plus de pages anciennes après la page 2
-… AirlineGeeks : page 1047 atteinte (2015-06-19)
-… Leeham News : page 378 atteinte (2015-08-03)
-• Flightradar24 : pas de page 173 (HTTPError)
+2737 articles ajoutés à ce passage ; 734457 archivés ; 17538 journaux différents
+… Air Journal : page 449 atteinte (2015-04-01)
+… Aerobuzz : page 571 atteinte (2015-08-31)
+… Journal de l’Aviation : page 777 atteinte (2015-10-28)
+… Aerovfr : page 246 atteinte (2014-12-25)
+• AirlineGeeks : pas de page 1062 (HTTPError)
+… Leeham News : page 393 atteinte (2015-03-24)
