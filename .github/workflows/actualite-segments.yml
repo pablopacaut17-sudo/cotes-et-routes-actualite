@@ -42,7 +42,7 @@ jobs:
           Y = pathlib.Path('.github/workflows/actualite-rattrapage.yml').read_text(encoding='utf-8')
           M = 'PY' + 'EOF'
           R = {'__name__': 'segment'}
-          exec(textwrap.dedent(Y.split("<<'" + M + "'\n", 1)[1].split('\n          ' + M, 1)[0]), R)
+          exec(textwrap.dedent(Y.split("<<'" + M + "'\n", 1)[1].split('\n          ' + M, 1)[0]).replace('time.sleep(0.2)', 'time.sleep(0.8)'), R)
           A, js = R['A'], R['jour_suivant']
           TRANCHES = [('2008-02-01', '2010-03-31'), ('2006-01-01', '2008-01-31'), ('2003-12-01', '2005-12-31'),
                       ('2001-11-01', '2003-11-30'), ('2000-01-01', '2001-10-31')]
@@ -68,9 +68,14 @@ jobs:
           e = json.loads(ETAT.read_text(encoding='utf-8')) if ETAT.exists() else {}
           e.setdefault('pos', FIN)
           new, rapport, t0 = [], [], time.time()
+          pauses = 0
           while e['pos'] >= DEB and time.time() - t0 < BUDGET:
               if not R['un_jour'](e['pos'], RECH, new, rapport):
-                  break
+                  pauses += 1  # Google freine : on attend un peu puis on reprend le même jour (au lieu d'abandonner le passage)
+                  if pauses > 8:
+                      break
+                  time.sleep(min(60 * pauses, 300))
+                  continue
               e['pos'] = js(e['pos'], -1)
           T.write_text(json.dumps({'new': new, 'rapport': rapport, 'etat': e}, ensure_ascii=False), encoding='utf-8')
           print(len(new), 'titres relevés ; position', e['pos'])

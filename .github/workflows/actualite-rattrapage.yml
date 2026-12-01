@@ -82,7 +82,7 @@ jobs:
                       except Exception as x:
                           err += 1
                           print('erreur', d, q, type(x).__name__, flush=True)
-                      time.sleep(0.2)
+                      time.sleep(0.4)
                   except Exception as _e_:
                       print(f'⚠️ élément ignoré : {type(_e_).__name__} {str(_e_)[:150]}', flush=True)
               if err > len(recherches) // 2:
