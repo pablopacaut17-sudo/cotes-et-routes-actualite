@@ -3,19 +3,19 @@
  "ancien": "2016-02-19",
  "flux": {
   "Air Journal": {
-   "page": 480,
+   "page": 495,
    "fini": false,
-   "plus_ancien": "2014-07-07T10:00Z"
+   "plus_ancien": "2014-02-24T14:30Z"
   },
   "Aerobuzz": {
-   "page": 602,
+   "page": 617,
    "fini": false,
-   "plus_ancien": "2015-03-04T06:19Z"
+   "plus_ancien": "2014-12-31T14:01Z"
   },
   "Journal de l’Aviation": {
-   "page": 808,
+   "page": 823,
    "fini": false,
-   "plus_ancien": "2015-05-27T10:14Z"
+   "plus_ancien": "2015-03-25T12:21Z"
   },
   "AeroWeb-fr": {
    "page": 2,
@@ -88,9 +88,9 @@
    "plus_ancien": "2019-01-04T14:00Z"
   },
   "Leeham News": {
-   "page": 424,
+   "page": 439,
    "fini": false,
-   "plus_ancien": "2014-07-13T15:07Z"
+   "plus_ancien": "2014-01-14T07:00Z"
   },
   "Runway Girl": {
    "page": 2,
