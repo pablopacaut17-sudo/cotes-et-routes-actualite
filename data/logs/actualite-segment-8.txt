@@ -1,35 +1,43 @@
-Dernier passage : 2026-12-02 19:23 UTC
-Tranche 2010-04-01 → 2011-08-31 : remontée jusqu’au 2010-07-29.
-1399 articles ajoutés à ce passage ; 1070034 archivés en tout
-✓ 2010-08-28 : 77 titres
-✓ 2010-08-27 : 91 titres
-✓ 2010-08-26 : 151 titres
-✓ 2010-08-25 : 159 titres
-✓ 2010-08-24 : 110 titres
-✓ 2010-08-23 : 134 titres
-✓ 2010-08-22 : 87 titres
-✓ 2010-08-21 : 57 titres
-✓ 2010-08-20 : 62 titres
-✓ 2010-08-19 : 113 titres
-✓ 2010-08-18 : 161 titres
-✓ 2010-08-17 : 111 titres
-✓ 2010-08-16 : 133 titres
-✓ 2010-08-15 : 117 titres
-✓ 2010-08-14 : 65 titres
-✓ 2010-08-13 : 78 titres
-✓ 2010-08-12 : 100 titres
-✓ 2010-08-11 : 132 titres
-✓ 2010-08-10 : 109 titres
-✓ 2010-08-09 : 117 titres
-✓ 2010-08-08 : 116 titres
-✓ 2010-08-07 : 58 titres
-✓ 2010-08-06 : 81 titres
-✓ 2010-08-05 : 144 titres
-✓ 2010-08-04 : 138 titres
-✓ 2010-08-03 : 139 titres
-✓ 2010-08-02 : 112 titres
-✓ 2010-08-01 : 108 titres
-✓ 2010-07-31 : 36 titres
-✓ 2010-07-30 : 133 titres
-✓ 2010-07-29 : 63 titres
-⏸️ 2010-07-28 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-02 20:25 UTC
+Tranche 2010-04-01 → 2011-08-31 : remontée jusqu’au 2010-06-12.
+2182 articles ajoutés à ce passage ; 1087004 archivés en tout
+✓ 2010-07-21 : 137 titres
+✓ 2010-07-20 : 227 titres
+✓ 2010-07-19 : 176 titres
+✓ 2010-07-18 : 121 titres
+✓ 2010-07-17 : 77 titres
+✓ 2010-07-16 : 90 titres
+✓ 2010-07-15 : 104 titres
+✓ 2010-07-14 : 112 titres
+✓ 2010-07-13 : 140 titres
+✓ 2010-07-12 : 144 titres
+✓ 2010-07-11 : 83 titres
+✓ 2010-07-10 : 63 titres
+✓ 2010-07-09 : 92 titres
+✓ 2010-07-08 : 106 titres
+✓ 2010-07-07 : 118 titres
+✓ 2010-07-06 : 83 titres
+✓ 2010-07-05 : 115 titres
+✓ 2010-07-04 : 110 titres
+✓ 2010-07-03 : 69 titres
+✓ 2010-07-02 : 121 titres
+✓ 2010-07-01 : 134 titres
+✓ 2010-06-30 : 173 titres
+✓ 2010-06-29 : 176 titres
+✓ 2010-06-28 : 147 titres
+✓ 2010-06-27 : 87 titres
+✓ 2010-06-26 : 57 titres
+✓ 2010-06-25 : 94 titres
+✓ 2010-06-24 : 143 titres
+✓ 2010-06-23 : 124 titres
+✓ 2010-06-22 : 143 titres
+✓ 2010-06-21 : 91 titres
+✓ 2010-06-20 : 114 titres
+✓ 2010-06-19 : 53 titres
+✓ 2010-06-18 : 95 titres
+✓ 2010-06-17 : 102 titres
+✓ 2010-06-16 : 176 titres
+✓ 2010-06-15 : 193 titres
+✓ 2010-06-14 : 104 titres
+✓ 2010-06-13 : 91 titres
+✓ 2010-06-12 : 78 titres
