@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: actualite-segments
@@ -99,3 +100,25 @@ jobs:
             sleep $((10 + RANDOM % 30))
           done
           exit 1
+
+  # 02/12/2026 : GitHub a cessé de lancer les passages programmés pendant 13 h (nuit du 1er au 2). Pour ne plus dépendre
+  # de ses horaires, chaque passage relance le suivant lui-même, et relance aussi les deux autres robots de l'actualité
+  # s'ils n'ont pas tourné depuis plus de 70 minutes.
+  relancer:
+    needs: tranche
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Relancer la suite
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          for w in actualite.yml actualite-rattrapage.yml; do
+            der=$(gh api "repos/$REPO/actions/workflows/$w/runs?per_page=1" --jq '.workflow_runs[0].created_at' 2>/dev/null || echo "")
+            age=$(( $(date +%s) - $(date -d "${der:-1970-01-01}" +%s) ))
+            if [ "$age" -gt 4200 ]; then echo "Relance de $w (dernier passage il y a $((age/60)) min)"; gh api -X POST "repos/$REPO/actions/workflows/$w/dispatches" -f ref=main || true; fi
+          done
+          sleep 60
+          gh api -X POST "repos/$REPO/actions/workflows/actualite-segments.yml/dispatches" -f ref=main && echo "Passage suivant des 13 robots lancé"
