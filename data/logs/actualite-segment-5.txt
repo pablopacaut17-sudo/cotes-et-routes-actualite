@@ -1,43 +1,19 @@
-Dernier passage : 2026-12-02 22:16 UTC
-Tranche 2014-11-01 → 2016-05-31 : remontée jusqu’au 2014-11-17.
-4648 articles ajoutés à ce passage ; 1121027 archivés en tout
-✓ 2014-12-26 : 146 titres
-✓ 2014-12-25 : 104 titres
-✓ 2014-12-24 : 119 titres
-✓ 2014-12-23 : 294 titres
-✓ 2014-12-22 : 428 titres
-✓ 2014-12-21 : 290 titres
-✓ 2014-12-20 : 152 titres
-✓ 2014-12-19 : 227 titres
-✓ 2014-12-18 : 282 titres
-✓ 2014-12-17 : 309 titres
-✓ 2014-12-16 : 339 titres
-✓ 2014-12-15 : 366 titres
-✓ 2014-12-14 : 263 titres
-✓ 2014-12-13 : 166 titres
-✓ 2014-12-12 : 229 titres
-✓ 2014-12-11 : 307 titres
-✓ 2014-12-10 : 280 titres
-✓ 2014-12-09 : 342 titres
-✓ 2014-12-08 : 285 titres
-✓ 2014-12-07 : 291 titres
-✓ 2014-12-06 : 123 titres
-✓ 2014-12-05 : 220 titres
-✓ 2014-12-04 : 323 titres
-✓ 2014-12-03 : 298 titres
-✓ 2014-12-02 : 303 titres
-✓ 2014-12-01 : 255 titres
-✓ 2014-11-30 : 262 titres
-✓ 2014-11-29 : 157 titres
-✓ 2014-11-28 : 194 titres
-✓ 2014-11-27 : 223 titres
-✓ 2014-11-26 : 295 titres
-✓ 2014-11-25 : 323 titres
-✓ 2014-11-24 : 291 titres
-✓ 2014-11-23 : 237 titres
-✓ 2014-11-22 : 156 titres
-✓ 2014-11-21 : 197 titres
-✓ 2014-11-20 : 335 titres
-✓ 2014-11-19 : 343 titres
-✓ 2014-11-18 : 327 titres
-✓ 2014-11-17 : 286 titres
+Dernier passage : 2026-12-02 22:47 UTC
+Tranche 2014-11-01 → 2016-05-31 : ✅ terminée.
+1441 articles ajoutés à ce passage ; 1126857 archivés en tout
+✓ 2014-11-16 : 256 titres
+✓ 2014-11-15 : 160 titres
+✓ 2014-11-14 : 214 titres
+✓ 2014-11-13 : 228 titres
+✓ 2014-11-12 : 327 titres
+✓ 2014-11-11 : 246 titres
+✓ 2014-11-10 : 209 titres
+✓ 2014-11-09 : 167 titres
+✓ 2014-11-08 : 124 titres
+✓ 2014-11-07 : 168 titres
+✓ 2014-11-06 : 275 titres
+✓ 2014-11-05 : 299 titres
+✓ 2014-11-04 : 279 titres
+✓ 2014-11-03 : 305 titres
+✓ 2014-11-02 : 236 titres
+✓ 2014-11-01 : 143 titres
