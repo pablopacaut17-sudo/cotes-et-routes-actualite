@@ -1,43 +1,24 @@
-Dernier passage : 2026-12-02 21:15 UTC
-Tranche 2010-04-01 → 2011-08-31 : remontée jusqu’au 2010-04-22.
-2404 articles ajoutés à ce passage ; 1105402 archivés en tout
-✓ 2010-05-31 : 129 titres
-✓ 2010-05-30 : 68 titres
-✓ 2010-05-29 : 48 titres
-✓ 2010-05-28 : 83 titres
-✓ 2010-05-27 : 114 titres
-✓ 2010-05-26 : 142 titres
-✓ 2010-05-25 : 107 titres
-✓ 2010-05-24 : 100 titres
-✓ 2010-05-23 : 120 titres
-✓ 2010-05-22 : 117 titres
-✓ 2010-05-21 : 156 titres
-✓ 2010-05-20 : 106 titres
-✓ 2010-05-19 : 169 titres
-✓ 2010-05-18 : 161 titres
-✓ 2010-05-17 : 168 titres
-✓ 2010-05-16 : 110 titres
-✓ 2010-05-15 : 106 titres
-✓ 2010-05-14 : 136 titres
-✓ 2010-05-13 : 148 titres
-✓ 2010-05-12 : 139 titres
-✓ 2010-05-11 : 162 titres
-✓ 2010-05-10 : 193 titres
-✓ 2010-05-09 : 122 titres
-✓ 2010-05-08 : 80 titres
-✓ 2010-05-07 : 82 titres
-✓ 2010-05-06 : 176 titres
-✓ 2010-05-05 : 97 titres
-✓ 2010-05-04 : 116 titres
-✓ 2010-05-03 : 137 titres
-✓ 2010-05-02 : 76 titres
-✓ 2010-05-01 : 60 titres
-✓ 2010-04-30 : 84 titres
-✓ 2010-04-29 : 117 titres
-✓ 2010-04-28 : 141 titres
-✓ 2010-04-27 : 160 titres
-✓ 2010-04-26 : 103 titres
-✓ 2010-04-25 : 103 titres
-✓ 2010-04-24 : 80 titres
-✓ 2010-04-23 : 111 titres
-✓ 2010-04-22 : 174 titres
+Dernier passage : 2026-12-02 21:51 UTC
+Tranche 2010-04-01 → 2011-08-31 : ✅ terminée.
+986 articles ajoutés à ce passage ; 1109705 archivés en tout
+✓ 2010-04-21 : 162 titres
+✓ 2010-04-20 : 189 titres
+✓ 2010-04-19 : 224 titres
+✓ 2010-04-18 : 216 titres
+✓ 2010-04-17 : 101 titres
+✓ 2010-04-16 : 178 titres
+✓ 2010-04-15 : 242 titres
+✓ 2010-04-14 : 216 titres
+✓ 2010-04-13 : 127 titres
+✓ 2010-04-12 : 124 titres
+✓ 2010-04-11 : 65 titres
+✓ 2010-04-10 : 95 titres
+✓ 2010-04-09 : 80 titres
+✓ 2010-04-08 : 118 titres
+✓ 2010-04-07 : 111 titres
+✓ 2010-04-06 : 131 titres
+✓ 2010-04-05 : 99 titres
+✓ 2010-04-04 : 72 titres
+✓ 2010-04-03 : 74 titres
+✓ 2010-04-02 : 111 titres
+✓ 2010-04-01 : 139 titres
