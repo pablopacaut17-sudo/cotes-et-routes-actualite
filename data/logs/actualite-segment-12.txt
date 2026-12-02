@@ -1,43 +1,4 @@
-Dernier passage : 2026-12-02 19:12 UTC
+Dernier passage : 2026-12-02 19:40 UTC
 Tranche 2016-06-01 → 2018-05-31 : ✅ terminée.
-3628 articles ajoutés à ce passage ; 1049910 archivés en tout
-✓ 2016-07-10 : 132 titres
-✓ 2016-07-09 : 90 titres
-✓ 2016-07-08 : 110 titres
-✓ 2016-07-07 : 125 titres
-✓ 2016-07-06 : 154 titres
-✓ 2016-07-05 : 159 titres
-✓ 2016-07-04 : 159 titres
-✓ 2016-07-03 : 88 titres
-✓ 2016-07-02 : 73 titres
-✓ 2016-07-01 : 172 titres
-✓ 2016-06-30 : 209 titres
-✓ 2016-06-29 : 189 titres
-✓ 2016-06-28 : 192 titres
-✓ 2016-06-27 : 199 titres
-✓ 2016-06-26 : 119 titres
-✓ 2016-06-25 : 77 titres
-✓ 2016-06-24 : 121 titres
-✓ 2016-06-23 : 195 titres
-✓ 2016-06-22 : 120 titres
-✓ 2016-06-21 : 190 titres
-✓ 2016-06-20 : 117 titres
-✓ 2016-06-19 : 143 titres
-✓ 2016-06-18 : 80 titres
-✓ 2016-06-17 : 114 titres
-✓ 2016-06-16 : 173 titres
-✓ 2016-06-15 : 170 titres
-✓ 2016-06-14 : 140 titres
-✓ 2016-06-13 : 132 titres
-✓ 2016-06-12 : 127 titres
-✓ 2016-06-11 : 135 titres
-✓ 2016-06-10 : 192 titres
-✓ 2016-06-09 : 224 titres
-✓ 2016-06-08 : 155 titres
-✓ 2016-06-07 : 155 titres
-✓ 2016-06-06 : 123 titres
-✓ 2016-06-05 : 127 titres
-✓ 2016-06-04 : 57 titres
-✓ 2016-06-03 : 151 titres
-✓ 2016-06-02 : 238 titres
-✓ 2016-06-01 : 164 titres
+0 articles ajoutés à ce passage ; 1072140 archivés en tout
+
