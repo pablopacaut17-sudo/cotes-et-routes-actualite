@@ -1,7 +1,43 @@
-Dernier passage : 2026-12-02 16:25 UTC
-Tranche 2013-04-01 → 2014-10-31 : remontée jusqu’au 2014-03-09.
-0 articles ajoutés à ce passage ; 960777 archivés en tout
-⏸️ 2014-03-08 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2014-03-08 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2014-03-08 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2014-03-08 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-02 17:20 UTC
+Tranche 2013-04-01 → 2014-10-31 : remontée jusqu’au 2014-01-23.
+3896 articles ajoutés à ce passage ; 983775 archivés en tout
+✓ 2014-03-03 : 246 titres
+✓ 2014-03-02 : 185 titres
+✓ 2014-03-01 : 130 titres
+✓ 2014-02-28 : 178 titres
+✓ 2014-02-27 : 264 titres
+✓ 2014-02-26 : 250 titres
+✓ 2014-02-25 : 302 titres
+✓ 2014-02-24 : 262 titres
+✓ 2014-02-23 : 162 titres
+✓ 2014-02-22 : 203 titres
+✓ 2014-02-21 : 213 titres
+✓ 2014-02-20 : 252 titres
+✓ 2014-02-19 : 258 titres
+✓ 2014-02-18 : 282 titres
+✓ 2014-02-17 : 297 titres
+✓ 2014-02-16 : 240 titres
+✓ 2014-02-15 : 143 titres
+✓ 2014-02-14 : 217 titres
+✓ 2014-02-13 : 230 titres
+✓ 2014-02-12 : 253 titres
+✓ 2014-02-11 : 301 titres
+✓ 2014-02-10 : 195 titres
+✓ 2014-02-09 : 153 titres
+✓ 2014-02-08 : 115 titres
+✓ 2014-02-07 : 149 titres
+✓ 2014-02-06 : 246 titres
+✓ 2014-02-05 : 260 titres
+✓ 2014-02-04 : 277 titres
+✓ 2014-02-03 : 289 titres
+✓ 2014-02-02 : 168 titres
+✓ 2014-02-01 : 131 titres
+✓ 2014-01-31 : 211 titres
+✓ 2014-01-30 : 250 titres
+✓ 2014-01-29 : 236 titres
+✓ 2014-01-28 : 288 titres
+✓ 2014-01-27 : 244 titres
+✓ 2014-01-26 : 201 titres
+✓ 2014-01-25 : 112 titres
+✓ 2014-01-24 : 147 titres
+✓ 2014-01-23 : 226 titres
