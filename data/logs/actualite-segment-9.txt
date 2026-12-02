@@ -1,8 +1,43 @@
-Dernier passage : 2026-12-02 19:23 UTC
-Tranche 2022-05-01 → 2024-04-13 : remontée jusqu’au 2022-06-24.
-0 articles ajoutés à ce passage ; 1068635 archivés en tout
-⏸️ 2022-06-23 : Google Actualités ne répond plus (47 erreurs), reprise au prochain passage
-⏸️ 2022-06-23 : Google Actualités ne répond plus (47 erreurs), reprise au prochain passage
-⏸️ 2022-06-23 : Google Actualités ne répond plus (47 erreurs), reprise au prochain passage
-⏸️ 2022-06-23 : Google Actualités ne répond plus (47 erreurs), reprise au prochain passage
-⏸️ 2022-06-23 : Google Actualités ne répond plus (47 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-02 20:09 UTC
+Tranche 2022-05-01 → 2024-04-13 : ✅ terminée.
+4792 articles ajoutés à ce passage ; 1076985 archivés en tout
+✓ 2022-06-09 : 299 titres
+✓ 2022-06-08 : 219 titres
+✓ 2022-06-07 : 206 titres
+✓ 2022-06-06 : 253 titres
+✓ 2022-06-05 : 174 titres
+✓ 2022-06-04 : 144 titres
+✓ 2022-06-03 : 207 titres
+✓ 2022-06-02 : 231 titres
+✓ 2022-06-01 : 363 titres
+✓ 2022-05-31 : 297 titres
+✓ 2022-05-30 : 187 titres
+✓ 2022-05-29 : 186 titres
+✓ 2022-05-28 : 115 titres
+✓ 2022-05-27 : 193 titres
+✓ 2022-05-26 : 206 titres
+✓ 2022-05-25 : 256 titres
+✓ 2022-05-24 : 200 titres
+✓ 2022-05-23 : 246 titres
+✓ 2022-05-22 : 250 titres
+✓ 2022-05-21 : 149 titres
+✓ 2022-05-20 : 176 titres
+✓ 2022-05-19 : 198 titres
+✓ 2022-05-18 : 313 titres
+✓ 2022-05-17 : 310 titres
+✓ 2022-05-16 : 228 titres
+✓ 2022-05-15 : 159 titres
+✓ 2022-05-14 : 114 titres
+✓ 2022-05-13 : 218 titres
+✓ 2022-05-12 : 222 titres
+✓ 2022-05-11 : 249 titres
+✓ 2022-05-10 : 258 titres
+✓ 2022-05-09 : 248 titres
+✓ 2022-05-08 : 203 titres
+✓ 2022-05-07 : 132 titres
+✓ 2022-05-06 : 165 titres
+✓ 2022-05-05 : 289 titres
+✓ 2022-05-04 : 246 titres
+✓ 2022-05-03 : 230 titres
+✓ 2022-05-02 : 228 titres
+✓ 2022-05-01 : 239 titres
