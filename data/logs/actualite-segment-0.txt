@@ -1,43 +1,22 @@
-Dernier passage : 2026-12-01 23:37 UTC
-Tranche 2008-02-01 → 2010-03-31 : remontée jusqu’au 2010-01-16.
-2058 articles ajoutés à ce passage ; 826830 archivés en tout
-✓ 2010-02-24 : 141 titres
-✓ 2010-02-23 : 124 titres
-✓ 2010-02-22 : 118 titres
-✓ 2010-02-21 : 116 titres
-✓ 2010-02-20 : 70 titres
-✓ 2010-02-19 : 87 titres
-✓ 2010-02-18 : 100 titres
-✓ 2010-02-17 : 121 titres
-✓ 2010-02-16 : 71 titres
-✓ 2010-02-15 : 122 titres
-✓ 2010-02-14 : 89 titres
-✓ 2010-02-13 : 53 titres
-✓ 2010-02-12 : 61 titres
-✓ 2010-02-11 : 108 titres
-✓ 2010-02-10 : 109 titres
-✓ 2010-02-09 : 174 titres
-✓ 2010-02-08 : 186 titres
-✓ 2010-02-07 : 76 titres
-✓ 2010-02-06 : 47 titres
-✓ 2010-02-05 : 60 titres
-✓ 2010-02-04 : 81 titres
-✓ 2010-02-03 : 88 titres
-✓ 2010-02-02 : 175 titres
-✓ 2010-02-01 : 186 titres
-✓ 2010-01-31 : 111 titres
-✓ 2010-01-30 : 76 titres
-✓ 2010-01-29 : 106 titres
-✓ 2010-01-28 : 100 titres
-✓ 2010-01-27 : 78 titres
-✓ 2010-01-26 : 111 titres
-✓ 2010-01-25 : 148 titres
-✓ 2010-01-24 : 129 titres
-✓ 2010-01-23 : 59 titres
-✓ 2010-01-22 : 115 titres
-✓ 2010-01-21 : 218 titres
-✓ 2010-01-20 : 143 titres
-✓ 2010-01-19 : 121 titres
-✓ 2010-01-18 : 77 titres
-✓ 2010-01-17 : 116 titres
-✓ 2010-01-16 : 86 titres
+Dernier passage : 2026-12-02 01:42 UTC
+Tranche 2008-02-01 → 2010-03-31 : remontée jusqu’au 2009-12-31.
+624 articles ajoutés à ce passage ; 870945 archivés en tout
+✓ 2010-01-15 : 68 titres
+✓ 2010-01-14 : 106 titres
+✓ 2010-01-13 : 135 titres
+✓ 2010-01-12 : 142 titres
+✓ 2010-01-11 : 160 titres
+✓ 2010-01-10 : 81 titres
+✓ 2010-01-09 : 105 titres
+✓ 2010-01-08 : 93 titres
+✓ 2010-01-07 : 122 titres
+✓ 2010-01-06 : 119 titres
+✓ 2010-01-05 : 101 titres
+✓ 2010-01-04 : 98 titres
+✓ 2010-01-03 : 76 titres
+✓ 2010-01-02 : 50 titres
+✓ 2010-01-01 : 78 titres
+✓ 2009-12-31 : 38 titres
+⏸️ 2009-12-30 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2009-12-30 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2009-12-30 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
