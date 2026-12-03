@@ -1,37 +1,20 @@
-Dernier passage : 2026-12-03 19:46 UTC
-Tranche 2008-02-01 → 2010-03-31 : remontée jusqu’au 2008-11-21.
-1044 articles ajoutés à ce passage ; 1160415 archivés en tout
-✓ 2008-12-22 : 79 titres
-✓ 2008-12-21 : 108 titres
-✓ 2008-12-20 : 104 titres
-✓ 2008-12-19 : 67 titres
-✓ 2008-12-18 : 129 titres
-✓ 2008-12-17 : 97 titres
-✓ 2008-12-16 : 70 titres
-✓ 2008-12-15 : 39 titres
-✓ 2008-12-14 : 74 titres
-✓ 2008-12-13 : 55 titres
-✓ 2008-12-12 : 52 titres
-✓ 2008-12-11 : 69 titres
-✓ 2008-12-10 : 101 titres
-✓ 2008-12-09 : 85 titres
-✓ 2008-12-08 : 76 titres
-✓ 2008-12-07 : 63 titres
-✓ 2008-12-06 : 58 titres
-✓ 2008-12-05 : 60 titres
-✓ 2008-12-04 : 87 titres
-✓ 2008-12-03 : 86 titres
-✓ 2008-12-02 : 105 titres
-✓ 2008-12-01 : 128 titres
-✓ 2008-11-30 : 92 titres
-✓ 2008-11-29 : 49 titres
-✓ 2008-11-28 : 59 titres
-✓ 2008-11-27 : 121 titres
-✓ 2008-11-26 : 119 titres
-✓ 2008-11-25 : 91 titres
-✓ 2008-11-24 : 74 titres
-✓ 2008-11-23 : 74 titres
-✓ 2008-11-22 : 41 titres
-✓ 2008-11-21 : 56 titres
-⏸️ 2008-11-20 : Google Actualités ne répond plus (69 erreurs), reprise au prochain passage
-⏸️ 2008-11-20 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-03 20:45 UTC
+Tranche 2008-02-01 → 2010-03-31 : remontée jusqu’au 2008-11-07.
+474 articles ajoutés à ce passage ; 1161175 archivés en tout
+✓ 2008-11-20 : 81 titres
+✓ 2008-11-19 : 93 titres
+✓ 2008-11-18 : 112 titres
+✓ 2008-11-17 : 75 titres
+✓ 2008-11-16 : 41 titres
+✓ 2008-11-15 : 38 titres
+✓ 2008-11-14 : 68 titres
+✓ 2008-11-13 : 102 titres
+✓ 2008-11-12 : 145 titres
+✓ 2008-11-11 : 122 titres
+✓ 2008-11-10 : 78 titres
+✓ 2008-11-09 : 75 titres
+✓ 2008-11-08 : 75 titres
+✓ 2008-11-07 : 87 titres
+⏸️ 2008-11-06 : Google Actualités ne répond plus (62 erreurs), reprise au prochain passage
+⏸️ 2008-11-06 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2008-11-06 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
