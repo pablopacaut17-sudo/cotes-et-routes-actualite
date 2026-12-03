@@ -1,27 +1,20 @@
-Dernier passage : 2026-12-03 11:35 UTC
-Tranche 2008-02-01 → 2010-03-31 : remontée jusqu’au 2009-02-19.
-769 articles ajoutés à ce passage ; 1154191 archivés en tout
-✓ 2009-03-12 : 88 titres
-✓ 2009-03-11 : 96 titres
-✓ 2009-03-10 : 96 titres
-✓ 2009-03-09 : 72 titres
-✓ 2009-03-08 : 60 titres
-✓ 2009-03-07 : 62 titres
-✓ 2009-03-06 : 68 titres
-✓ 2009-03-05 : 94 titres
-✓ 2009-03-04 : 92 titres
-✓ 2009-03-03 : 97 titres
-✓ 2009-03-02 : 98 titres
-✓ 2009-03-01 : 91 titres
-✓ 2009-02-28 : 74 titres
-✓ 2009-02-27 : 86 titres
-✓ 2009-02-26 : 111 titres
-✓ 2009-02-25 : 109 titres
-✓ 2009-02-24 : 154 titres
-✓ 2009-02-23 : 119 titres
-✓ 2009-02-22 : 65 titres
-✓ 2009-02-21 : 40 titres
-✓ 2009-02-20 : 56 titres
-✓ 2009-02-19 : 59 titres
-⏸️ 2009-02-18 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2009-02-18 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-03 12:36 UTC
+Tranche 2008-02-01 → 2010-03-31 : remontée jusqu’au 2009-02-05.
+514 articles ajoutés à ce passage ; 1155176 archivés en tout
+✓ 2009-02-18 : 81 titres
+✓ 2009-02-17 : 94 titres
+✓ 2009-02-16 : 91 titres
+✓ 2009-02-15 : 81 titres
+✓ 2009-02-14 : 48 titres
+✓ 2009-02-13 : 104 titres
+✓ 2009-02-12 : 125 titres
+✓ 2009-02-11 : 110 titres
+✓ 2009-02-10 : 78 titres
+✓ 2009-02-09 : 87 titres
+✓ 2009-02-08 : 55 titres
+✓ 2009-02-07 : 41 titres
+✓ 2009-02-06 : 68 titres
+✓ 2009-02-05 : 116 titres
+⏸️ 2009-02-04 : Google Actualités ne répond plus (65 erreurs), reprise au prochain passage
+⏸️ 2009-02-04 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2009-02-04 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
