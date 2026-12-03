@@ -8,9 +8,9 @@
    "plus_ancien": "2010-01-05T15:20Z"
   },
   "Aerobuzz": {
-   "page": 917,
-   "fini": false,
-   "plus_ancien": "2006-05-01T06:33Z"
+   "page": 921,
+   "fini": true,
+   "plus_ancien": "1999-01-01T11:32Z"
   },
   "Journal de l’Aviation": {
    "page": 841,
@@ -123,7 +123,7 @@
    "plus_ancien": "9999"
   }
  },
- "fini": false,
+ "fini": true,
  "version": 2,
  "debut": "2000-01-01",
  "dense": "2016-05-31",
