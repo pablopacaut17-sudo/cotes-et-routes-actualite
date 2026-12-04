@@ -1,10 +1,23 @@
-Dernier passage : 2026-12-04 21:08 UTC
-Tranche 2008-02-01 → 2010-03-31 : remontée jusqu’au 2008-07-14.
-76 articles ajoutés à ce passage ; 1167344 archivés en tout
-✓ 2008-07-16 : 47 titres
-✓ 2008-07-15 : 77 titres
-✓ 2008-07-14 : 44 titres
-⏸️ 2008-07-13 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2008-07-13 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2008-07-13 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2008-07-13 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-04 22:00 UTC
+Tranche 2008-02-01 → 2010-03-31 : remontée jusqu’au 2008-06-27.
+496 articles ajoutés à ce passage ; 1168033 archivés en tout
+✓ 2008-07-13 : 99 titres
+✓ 2008-07-12 : 65 titres
+✓ 2008-07-11 : 82 titres
+✓ 2008-07-10 : 94 titres
+✓ 2008-07-09 : 92 titres
+✓ 2008-07-08 : 97 titres
+✓ 2008-07-07 : 93 titres
+✓ 2008-07-06 : 78 titres
+✓ 2008-07-05 : 60 titres
+✓ 2008-07-04 : 93 titres
+✓ 2008-07-03 : 114 titres
+✓ 2008-07-02 : 97 titres
+✓ 2008-07-01 : 80 titres
+✓ 2008-06-30 : 98 titres
+✓ 2008-06-29 : 76 titres
+✓ 2008-06-28 : 38 titres
+✓ 2008-06-27 : 47 titres
+⏸️ 2008-06-26 : Google Actualités ne répond plus (56 erreurs), reprise au prochain passage
+⏸️ 2008-06-26 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2008-06-26 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
