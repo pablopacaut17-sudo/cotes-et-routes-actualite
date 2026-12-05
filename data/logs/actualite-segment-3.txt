@@ -1,9 +1,7 @@
-Dernier passage : 2026-12-05 01:59 UTC
+Dernier passage : 2026-12-05 03:08 UTC
 Tranche 2001-11-01 → 2003-11-30 : remontée jusqu’au 2003-06-23.
-40 articles ajoutés à ce passage ; 1169267 archivés en tout
-✓ 2003-06-25 : 30 titres
-✓ 2003-06-24 : 40 titres
-✓ 2003-06-23 : 32 titres
+0 articles ajoutés à ce passage ; 1169477 archivés en tout
+⏸️ 2003-06-22 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
 ⏸️ 2003-06-22 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
 ⏸️ 2003-06-22 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
 ⏸️ 2003-06-22 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
