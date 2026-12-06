@@ -1,10 +1,10 @@
-Dernier passage : 2026-12-06 15:46 UTC
-Tranche 2006-01-01 → 2008-01-31 : remontée jusqu’au 2007-03-29.
-60 articles ajoutés à ce passage ; 1178925 archivés en tout
-✓ 2007-03-31 : 62 titres
-✓ 2007-03-30 : 48 titres
-✓ 2007-03-29 : 56 titres
-⏸️ 2007-03-28 : Google Actualités ne répond plus (72 erreurs), reprise au prochain passage
-⏸️ 2007-03-28 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2007-03-28 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2007-03-28 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-06 16:47 UTC
+Tranche 2006-01-01 → 2008-01-31 : remontée jusqu’au 2007-03-26.
+75 articles ajoutés à ce passage ; 1179088 archivés en tout
+✓ 2007-03-28 : 77 titres
+✓ 2007-03-27 : 86 titres
+✓ 2007-03-26 : 80 titres
+⏸️ 2007-03-25 : Google Actualités ne répond plus (84 erreurs), reprise au prochain passage
+⏸️ 2007-03-25 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2007-03-25 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2007-03-25 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
