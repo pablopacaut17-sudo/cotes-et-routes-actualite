@@ -1,10 +1,10 @@
-Dernier passage : 2026-12-10 06:39 UTC
-Tranche 2006-01-01 → 2008-01-31 : remontée jusqu’au 2006-09-06.
-63 articles ajoutés à ce passage ; 1189790 archivés en tout
-✓ 2006-09-08 : 43 titres
-✓ 2006-09-07 : 65 titres
-✓ 2006-09-06 : 37 titres
-⏸️ 2006-09-05 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2006-09-05 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2006-09-05 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2006-09-05 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-10 07:38 UTC
+Tranche 2006-01-01 → 2008-01-31 : remontée jusqu’au 2006-09-03.
+69 articles ajoutés à ce passage ; 1189877 archivés en tout
+✓ 2006-09-05 : 75 titres
+✓ 2006-09-04 : 92 titres
+✓ 2006-09-03 : 31 titres
+⏸️ 2006-09-02 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2006-09-02 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2006-09-02 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2006-09-02 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
