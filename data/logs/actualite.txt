@@ -1,5 +1,5 @@
-Dernier passage : 2026-12-11 04:08 UTC
-15 nouveaux articles ; 1192688 archivés sur 309 mois ; 23310 journaux différents
+Dernier passage : 2026-12-11 06:11 UTC
+29 nouveaux articles ; 1192886 archivés sur 309 mois ; 23310 journaux différents
 ✓ Air Journal : 100 titres
 ✓ Aerobuzz : 28 titres
 ✓ Journal de l’Aviation : 20 titres
@@ -9,16 +9,16 @@ Dernier passage : 2026-12-11 04:08 UTC
 ✓ DéplacementsPros : 20 titres
 ✓ L’Écho touristique : 20 titres
 ✓ Aerovfr : 19 titres
-✓ Aérocontact : 167 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
+✓ Aérocontact : 166 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
 ✓ Simple Flying : 10 titres
 ✓ AeroTime : 79 titres
 ✓ Aviation Week : 8 titres
 ✓ AIN : 71 titres (flux en panne : HTTPError HTTP Error 404: Not Found ; articles retrouvés par Google Actualités)
-✓ Airways Magazine : 23 titres (flux en panne : HTTPError HTTP Error 404: Not Found ; articles retrouvés par Google Actualités)
+✓ Airways Magazine : 24 titres (flux en panne : HTTPError HTTP Error 404: Not Found ; articles retrouvés par Google Actualités)
 ✓ AirlineGeeks : 10 titres
 ✓ One Mile at a Time : 25 titres
 ✓ Leeham News : 10 titres
-✓ Runway Girl : 26 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
+✓ Runway Girl : 24 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
 ✓ Flying Magazine : 10 titres
 ✓ AVweb : 10 titres
 ✓ Flightradar24 : 10 titres
@@ -27,19 +27,19 @@ Dernier passage : 2026-12-11 04:08 UTC
 ✓ Google Actualités « aéroport » : 100 titres
 ✓ Google Actualités « "compagnie aérienne" » : 100 titres
 ✓ Google Actualités « "ligne aérienne" OR "nouvelle ligne" avion OR vols » : 9 titres
-✓ Google Actualités « "transport aérien" » : 87 titres
-✓ Google Actualités « Airbus -défense » : 99 titres
-✓ Google Actualités « Boeing » : 90 titres
+✓ Google Actualités « "transport aérien" » : 89 titres
+✓ Google Actualités « Airbus -défense » : 96 titres
+✓ Google Actualités « Boeing » : 86 titres
 ✓ Google Actualités « "Air France" OR Transavia OR KLM » : 100 titres
 ✓ Google Actualités « easyJet OR Ryanair OR Volotea OR Vueling OR Corsair » : 100 titres
 ✓ Google Actualités « "aviation civile" OR DGAC OR EASA OR AESA » : 51 titres
-✓ Google Actualités « "trafic aérien" OR "contrôle aérien" OR "contrôleurs aériens" » : 27 titres
+✘ Google Actualités « "trafic aérien" OR "contrôle aérien" OR "contrôleurs aériens" » : HTTPError HTTP Error 429: Too Many Requests
 ✓ Google Actualités « aéronautique -militaire » : 57 titres
 ✓ Google Actualités « aérodrome OR aéroclub OR ULM OR planeur OR montgolfière » : 46 titres
-✓ Google Actualités « hélicoptère -militaire -armée » : 46 titres
-✓ Google Actualités « accident avion » : 49 titres
-✓ Google Actualités « atterrissage urgence avion » : 22 titres
+✘ Google Actualités « hélicoptère -militaire -armée » : HTTPError HTTP Error 429: Too Many Requests
+✓ Google Actualités « accident avion » : 52 titres
+✓ Google Actualités « atterrissage urgence avion » : 24 titres
 ✓ Google Actualités « pilote de ligne OR hôtesse OR steward OR "personnel navigant" » : 25 titres
-✓ Google Actualités « avion passagers » : 52 titres
-✓ Google Actualités « Safran OR Dassault Aviation OR ATR OR Embraer » : 40 titres
+✓ Google Actualités « avion passagers » : 53 titres
+✓ Google Actualités « Safran OR Dassault Aviation OR ATR OR Embraer » : 39 titres
 ✓ Google Actualités « kérosène OR "carburant durable" avion » : 21 titres
