@@ -1,5 +1,5 @@
-Dernier passage : 2026-12-12 13:45 UTC
-44 nouveaux articles ; 1196859 archivés sur 315 mois ; 23345 journaux différents
+Dernier passage : 2026-12-12 15:47 UTC
+58 nouveaux articles ; 1197149 archivés sur 317 mois ; 23352 journaux différents
 ✓ Air Journal : 100 titres
 ✓ Aerobuzz : 27 titres
 ✓ Journal de l’Aviation : 20 titres
@@ -9,37 +9,37 @@ Dernier passage : 2026-12-12 13:45 UTC
 ✓ DéplacementsPros : 20 titres
 ✓ L’Écho touristique : 20 titres
 ✓ Aerovfr : 18 titres
-✓ Aérocontact : 182 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
+✓ Aérocontact : 184 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
 ✓ Simple Flying : 9 titres
 ✓ AeroTime : 77 titres
 ✓ Aviation Week : 8 titres
-✓ AIN : 58 titres (flux en panne : HTTPError HTTP Error 404: Not Found ; articles retrouvés par Google Actualités)
-✓ Airways Magazine : 23 titres (flux en panne : HTTPError HTTP Error 404: Not Found ; articles retrouvés par Google Actualités)
+✓ AIN : 53 titres (flux en panne : HTTPError HTTP Error 404: Not Found ; articles retrouvés par Google Actualités)
+✓ Airways Magazine : 20 titres (flux en panne : HTTPError HTTP Error 404: Not Found ; articles retrouvés par Google Actualités)
 ✓ AirlineGeeks : 10 titres
 ✓ One Mile at a Time : 25 titres
 ✓ Leeham News : 10 titres
-✓ Runway Girl : 36 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
+✓ Runway Girl : 37 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
 ✓ Flying Magazine : 9 titres
 ✓ AVweb : 9 titres
 ✓ Flightradar24 : 10 titres
-✓ Aviation Safety Network : 73 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
+✓ Aviation Safety Network : 77 titres (flux en panne : HTTPError HTTP Error 403: Forbidden ; articles retrouvés par Google Actualités)
 ✓ The Aviation Herald : 12 titres (flux en panne : ValueError flux illisible ; articles retrouvés par Google Actualités)
-✓ Google Actualités « aéroport » : 99 titres
+✓ Google Actualités « aéroport » : 98 titres
 ✓ Google Actualités « "compagnie aérienne" » : 100 titres
 ✓ Google Actualités « "ligne aérienne" OR "nouvelle ligne" avion OR vols » : 7 titres
-✓ Google Actualités « "transport aérien" » : 51 titres
-✓ Google Actualités « Airbus -défense » : 69 titres
-✓ Google Actualités « Boeing » : 48 titres
+✓ Google Actualités « "transport aérien" » : 50 titres
+✓ Google Actualités « Airbus -défense » : 74 titres
+✓ Google Actualités « Boeing » : 49 titres
 ✓ Google Actualités « "Air France" OR Transavia OR KLM » : 100 titres
 ✓ Google Actualités « easyJet OR Ryanair OR Volotea OR Vueling OR Corsair » : 100 titres
-✓ Google Actualités « "aviation civile" OR DGAC OR EASA OR AESA » : 49 titres
-✓ Google Actualités « "trafic aérien" OR "contrôle aérien" OR "contrôleurs aériens" » : 28 titres
-✓ Google Actualités « aéronautique -militaire » : 53 titres
-✓ Google Actualités « aérodrome OR aéroclub OR ULM OR planeur OR montgolfière » : 46 titres
+✓ Google Actualités « "aviation civile" OR DGAC OR EASA OR AESA » : 48 titres
+✓ Google Actualités « "trafic aérien" OR "contrôle aérien" OR "contrôleurs aériens" » : 44 titres
+✓ Google Actualités « aéronautique -militaire » : 49 titres
+✓ Google Actualités « aérodrome OR aéroclub OR ULM OR planeur OR montgolfière » : 45 titres
 ✓ Google Actualités « hélicoptère -militaire -armée » : 50 titres
-✓ Google Actualités « accident avion » : 51 titres
-✓ Google Actualités « atterrissage urgence avion » : 15 titres
-✓ Google Actualités « pilote de ligne OR hôtesse OR steward OR "personnel navigant" » : 49 titres
-✓ Google Actualités « avion passagers » : 65 titres
-✓ Google Actualités « Safran OR Dassault Aviation OR ATR OR Embraer » : 40 titres
-✓ Google Actualités « kérosène OR "carburant durable" avion » : 17 titres
+✓ Google Actualités « accident avion » : 49 titres
+✓ Google Actualités « atterrissage urgence avion » : 16 titres
+✓ Google Actualités « pilote de ligne OR hôtesse OR steward OR "personnel navigant" » : 50 titres
+✓ Google Actualités « avion passagers » : 66 titres
+✓ Google Actualités « Safran OR Dassault Aviation OR ATR OR Embraer » : 38 titres
+✓ Google Actualités « kérosène OR "carburant durable" avion » : 16 titres
