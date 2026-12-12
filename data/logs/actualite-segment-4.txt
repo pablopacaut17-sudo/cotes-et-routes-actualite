@@ -1,10 +1,10 @@
-Dernier passage : 2026-12-12 19:46 UTC
-Tranche 2000-01-01 → 2001-10-31 : remontée jusqu’au 2000-03-17.
-11 articles ajoutés à ce passage ; 1197756 archivés en tout
-✓ 2000-03-19 : 12 titres
-✓ 2000-03-18 : 11 titres
-✓ 2000-03-17 : 10 titres
-⏸️ 2000-03-16 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2000-03-16 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2000-03-16 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
-⏸️ 2000-03-16 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+Dernier passage : 2026-12-12 20:46 UTC
+Tranche 2000-01-01 → 2001-10-31 : remontée jusqu’au 2000-03-14.
+21 articles ajoutés à ce passage ; 1197911 archivés en tout
+✓ 2000-03-16 : 25 titres
+✓ 2000-03-15 : 23 titres
+✓ 2000-03-14 : 8 titres
+⏸️ 2000-03-13 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2000-03-13 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2000-03-13 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
+⏸️ 2000-03-13 : Google Actualités ne répond plus (85 erreurs), reprise au prochain passage
